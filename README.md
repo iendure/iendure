@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://endure.digital/" title="ENDURE — Built to last">
-    <img src="https://raw.githubusercontent.com/iendure/2Clipboard/main/assets/ENDURE__logo__dark_Built_to_last.svg" alt="ENDURE — Built to last" title="ENDURE — Built to last" width="420">
+    <img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/logo.svg" alt="ENDURE — Built to last" title="ENDURE — Built to last" width="420">
   </a>
 </p>
 
