@@ -8,9 +8,8 @@
 <p align="center"><strong>Built to last.</strong></p>
 
 <p align="center">
-  <a href="https://endure.digital/">Website</a> ·
-  <a href="https://endure.digital/brands">Brands</a> ·
-  <a href="https://c.endure.digital/">Contact</a> ·
+  <a href="https://endure.digital/">ENDURE Website</a> ·
+  <a href="https://endure.digital/brands">ENDURE Brands</a> ·
   <a href="https://w.endure.digital/">WhatsApp</a>
 </p>
 
@@ -33,8 +32,11 @@ patterns. Just tools that outlast trends.
 
 - Website: <https://endure.digital/>
 - Brands: <https://endure.digital/brands>
-- Contact: <https://c.endure.digital/>
+- Contact: <https://contact.endure.digital/>
 - WhatsApp: <https://w.endure.digital/>
+- Instagram: <https://www.instagram.com/endure.digital>
+- Facebook: <https://www.facebook.com/endure.digital>
+- Youtube: <https://www.youtube.com/@endure.digital>
 
 ---
 
