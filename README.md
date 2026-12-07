@@ -11,8 +11,7 @@
 [![Website](https://img.shields.io/badge/Website-endure.digital-00e0af?style=for-the-badge)](https://endure.digital)
 [![Knowledge Garden](https://img.shields.io/badge/Garden-endure.digital%2Fen-111317?style=for-the-badge)](https://endure.digital/en/)
 [![Lab](https://img.shields.io/badge/Lab-endure.digital%2Fen%2Flab-161b22?style=for-the-badge)](https://endure.digital/en/lab/)
-[![Brands](https://img.shields.io/badge/Brands-endure.digital%2Fbrands-1e293b?style=for-the-badge)](https://endure.digital/brands)
-
+[![Brands](https://img.shields.io/badge/brands-endure.digital%2Fen%2Flab-161b22?style=for-the-badge)](https://endure.digital/en/brands/)
 [![GitHub](https://img.shields.io/badge/GitHub-%40iendure-111827?style=for-the-badge&logo=github)](https://github.com/iendure)
 [![YouTube](https://img.shields.io/badge/YouTube-%40endure.digital-FF0000?style=for-the-badge&logo=youtube)](https://www.youtube.com/@endure.digital/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40endure.digital-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/endure.digital/)
