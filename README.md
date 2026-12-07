@@ -17,18 +17,10 @@
 ---
 
 ENDURE is a house of focused, durable tools for developers, writers and
-anyone who works with text, terminals and structured knowledge.
+anyone who works with text, terminals and structured knowledge. Created by Fernando José Caicedo Albarello, from Colombia for the FLOSS Community.
 
-Each brand solves one problem well. No bloat, no tracking, no dark
+Each app solves one problem well. No bloat, no tracking, no dark
 patterns. Just tools that outlast trends.
-
-## Brands
-
-| Brand | What it does | Status |
-|---|---|---|
-| [**2Clipboard**](https://github.com/iendure/2Clipboard) | Universal clipboard utility for Linux. Generate, format and copy project codes, file attachments, command output and booleans. | ✅ v2.2.0 |
-
-More coming. Follow the organisation to know when.
 
 ## Philosophy
 
@@ -47,5 +39,5 @@ More coming. Follow the organisation to know when.
 ---
 
 <p align="center">
-  <sub>ENDURE · Built to last · © 2026</sub>
+  <sub>ENDURE · Built to last · © 2011-2026</sub>
 </p>
