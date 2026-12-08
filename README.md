@@ -27,7 +27,7 @@
 
 <p align="center">
   <a href="https://endure.digital" title="ENDURE · Learning Garden">
-    <img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/ENDURE.Digital.jpg" alt="ENDURE — Learning Garden" width="100%" />
+    <img src="https://raw.githubusercontent.com/iendure/iendure/refs/heads/main/og-image.jpg" alt="ENDURE — Learning Garden" width="100%" />
   </a>
 </p>
 
